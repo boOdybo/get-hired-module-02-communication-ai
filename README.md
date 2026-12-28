@@ -1,6 +1,29 @@
-# GET HIRED — Module 02: MY COMMUNICATION FOUNDATION
+# GET HIRED · 02 — My Communication Foundation
 
-[افتح العرض المحدّث](https://boodybo.github.io/get-hired-module-02-communication-ai/) · [فهرس الوحدات 01–15](https://boodybo.github.io/get-hired-module-06-my-digital-presence/modules.html)
+**Professional message review and tone**  
+*Arabic-first interactive career-readiness series · Module 02 of 15*
+
+[**Open the interactive lesson →**](https://boodybo.github.io/get-hired-module-02-communication-ai/) · [Full course index](https://boodybo.github.io/get-hired-module-06-my-digital-presence/modules.html)
+
+## Learning experience
+
+A case-led exercise in reviewing a five-sentence message. Examine clarity, Grammarly feedback and ChatGPT tone feedback, then choose what to accept, reject or rewrite.
+
+**Learner deliverable:** A before/after communication audit that records the learner's choices.
+
+The scenarios and fictional graduate examples are for training. Learners should use their own verifiable information and review every AI-generated output before publishing or sending it.
+
+## Run the lesson
+
+Open [`docs/index.html`](docs/index.html) in a modern browser. The core lesson is a standalone HTML presentation; external AI tools may require internet and an account. Use the presentation's on-screen navigation and index.
+
+## Supporting materials in this repository
+
+- [`QA_Report.md`](QA_Report.md)
+- [`Student_Workbook_AR.md`](Student_Workbook_AR.md)
+- [`Trainer_Notes_and_Source_Mapping.md`](Trainer_Notes_and_Source_Mapping.md)
+
+## بالعربية
 
 النسخة الحالية في `docs/index.html` وتضم 12 شريحة بالصور والحركة وخط Alexandria. حرّر رسالة مريم من خمس جمل. قارن ملاحظات Grammarly مع تحليل نبرة ChatGPT ثم اختر تعديلاتك.
 
@@ -24,3 +47,7 @@
 - Source spelling is preserved in source mapping; no product features assumed universally available.
 
 </details>
+
+---
+
+[Previous: Who Am I?](https://github.com/boOdybo/get-hired-module-01-foundations) · [All 15 modules](https://boodybo.github.io/get-hired-module-06-my-digital-presence/modules.html) · [Next: My Story](https://github.com/boOdybo/get-hired-module-03-interview-prompt-engineering)
